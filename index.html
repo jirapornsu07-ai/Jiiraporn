@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>ประวัติส่วนตัว</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body { font-family: 'Prompt', sans-serif; }
+    .menu-item { cursor: pointer; font-weight: 500; }
+    .menu-item.active { font-weight: 700; text-decoration: underline; }
+    .content-section { display: none; }
+    .content-section.active { display: block; }
+    .gallery-item { transition: 0.3s; }
+    .gallery-item:hover { transform: scale(1.05); }
+    .award-item:hover { transform: translateY(-5px); }
+  </style>
+</head>
+
+<body class="bg-gradient-to-br from-red-200 to-red-200 min-h-screen">
+
+<!-- NAV -->
+<nav class="bg-black-900 text-black p-4 flex flex-wrap gap-6 justify-center">
+  <button class="menu-item active" data-page="home">หน้าแรก</button>
+  <button class="menu-item" data-page="profile">ประวัติส่วนตัว</button>
+  <button class="menu-item" data-page="education">ประวัติการศึกษา</button>
+  <button class="menu-item" data-page="skills">ความสามารถพิเศษ</button>
+  <button class="menu-item" data-page="certificate">เกียรติบัตร</button>
+  <button class="menu-item" data-page="awards">รางวัลและผลงาน</button>
+  <button class="menu-item" data-page="motto">คติประจำใจ</button>
+</nav>
+
+<!-- BANNER -->
+<section class="bg-gradient-to-r from-red-900 to-red-900 text-white py-16 text-center">
+    <div class="max-w-4xl mx-auto">
+        <div class="w-32 h-32 bg-gray-300 rounded-full mx-auto mb-6 border-4 border-white shadow-lg overflow-hidden">
+            <img src="ปก.png" alt="" class="w-full h-full object-cover">
+        </div>
+  <h1 class="text-4xl md:text-2xl font-bold mb-1">e-Portfolio</h1>
+  <h1 class="text-4xl md:text-2xl font-bold mb-1">Mrs.Jiraporn Suwan</h1>
+  <p class="text-lg md:text-xl opacity-90">
+    แผนกวิชาคอมพิวเตอร์ สาขาวิชาคอมพิวเตอร์ธุรกิจ
+    </p>
+    <p class="text-lg md:text-xl opacity-90">
+        Bua Yai Technical College
+     </p>
+</section>
+
+<main class="max-w-6xl mx-auto p-6">
+
+<!-- HOME -->
+<section id="home" class="content-section active">
+  <h2 class="text-3xl font-bold text-black mb-6 text-center">กิจกรรมและภาพบรรยากาศ</h2>
+
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+    <div class="gallery-item rounded-xl overflow-hidden shadow-lg relative">
+      <img src="รวม1.png" class="w-full h-48 object-cover">
+      <div class="absolute bottom-0 w-full bg-black/50 text-white p-2 text-sm">
+       กิจกรรมวันครู
+      </div>
+    </div>
+
+    <div class="gallery-item rounded-xl overflow-hidden shadow-lg relative">
+      <img src="น้อง3.png" class="w-full h-48 object-cover">
+      <div class="absolute bottom-0 w-full bg-black/50 text-white p-2 text-sm">
+        กิจกรรมรับน้อง
+      </div>
+    </div>
+
+    <div class="gallery-item rounded-xl overflow-hidden shadow-lg relative">
+      <img src="น้อง2.png" class="w-full h-48 object-cover">
+      <div class="absolute bottom-0 w-full bg-black/50 text-white p-2 text-sm">
+        กิจกรรมรับน้อง
+      </div>
+    </div>
+
+    <div class="gallery-item rounded-xl overflow-hidden shadow-lg relative">
+        <img src="น้อง1.png" class="w-full h-48 object-cover">
+        <div class="absolute bottom-0 w-full bg-black/50 text-white p-2 text-sm">
+            กิจกรรมรับน้อง
+        </div>
+     </div>
+
+     <div class="gallery-item rounded-xl overflow-hidden shadow-lg relative">
+        <img src="โรง1.png" class="w-full h-48 object-cover">
+        <div class="absolute bottom-0 w-full bg-black/50 text-white p-2 text-sm">
+          ประชุมฝึกงาน
+        </div>
+      </div>
+
+     <div class="gallery-item rounded-xl overflow-hidden shadow-lg relative">
+      <img src="โรง2.png" class="w-full h-48 object-cover">
+      <div class="absolute bottom-0 w-full bg-black/50 text-white p-2 text-sm">
+        เดินขบวนวันต่อต้านยาเสพติดโลก
+      </div>
+    </div>
+
+    <div class="gallery-item rounded-xl overflow-hidden shadow-lg relative">
+        <img src="โรง3.png" class="w-full h-48 object-cover">
+        <div class="absolute bottom-0 w-full bg-black/50 text-white p-2 text-sm">
+            เดินขบวนวันต่อต้านยาเสพติดโลก
+        </div>
+      </div>
+ 
+      <div class="gallery-item rounded-xl overflow-hidden shadow-lg relative">
+        <img src="เวียน.png" class="w-full h-48 object-cover">
+        <div class="absolute bottom-0 w-full bg-black/50 text-white p-2 text-sm">
+          กิจกรรมวันเข้าพรรษา
+        </div>
+      </div>
+  </div>
+</section>
+
+<!-- PROFILE -->
+<section id="profile" class="content-section">
+  <h2 class="text-3xl font-bold text-black mb-6">ประวัติส่วนตัว</h2>
+
+  <div class="bg-white rounded-xl p-6 space-y-3 shadow">
+    <p><b>ชื่อ-นามสกุล:</b> นางสาว จิราภรณ์ สุวรรณ </p>
+    <p><b>วันเกิด:</b> 25 สิงหาคม 2550</p>
+    <p><b>ที่อยู่:</b> 38 หมู่ 2 ต.ห้วยยาง อ.บัวใหญ่ จ.นครราชสีมา</p>
+    <p><b>โทร:</b> 097-9270113</p>
+    <p><b>อีเมล:</b> 66202040005@bic.ac.th</p>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="content-section">
+  <h2 class="text-3xl font-bold text-black mb-6">ประวัติการศึกษา</h2>
+
+  <div class="bg-white rounded-xl p-6 shadow space-y-4">
+    <p><b>ปัจจุบัน:</b> วิทยาลัยเทคนิคบัวใหญ่ </p>
+    <p><b>อนุบาล:</b> โรงเรียนบัวใหญ่วิทยา</p>
+    <p><b>ประถมศึกษา:</b> โรงเรียนบัวใหญ่วิทยา</p>
+    <p><b>มัธยมศึกษาตอนต้น:</b> โรงเรียนบัวใหญ่วิทยา</p>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="content-section">
+  <h2 class="text-3xl font-bold text-black mb-6">ความสามารถพิเศษ</h2>
+
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+    <div class="bg-white p-6 rounded-xl shadow text-center">
+      <div class="text-5xl mb-3">👨‍🍳</div>
+      <p class="font-semibold">ทำอาหาร</p>
+    </div>
+    <div class="bg-white p-6 rounded-xl shadow text-center">
+      <div class="text-5xl mb-3">✨</div>
+      <p class="font-semibold">กล้าแสดงออก</p>
+    </div>
+    <div class="bg-white p-6 rounded-xl shadow text-center">
+      <div class="text-5xl mb-3">🏐</div>
+      <p class="font-semibold">เล่นวอลเลย์บอล</p>
+    </div>
+    <div class="bg-white p-6 rounded-xl shadow text-center">
+      <div class="text-5xl mb-3"> 🥇 </div>
+      <p class="font-semibold">เล่นเปตอง</p>
+    </div>
+  </div>
+</section>
+<section id="certificate"  class="content-section">
+   <h2 class="text-3xl font-bold text-black mb-6 text-Left">เกียรติบัตร</h2>
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="bg-white rounded-xl shadow overflow-hidden hover:scale-105 transition">
+      <img src="เกียรติ1.jpg" class="w-full h-64 object-cover">
+      <div class="p-4 text-center font-semibold">
+       ⭐เกียรติบัตรอบรม
+      </div>
+    </div>
+    <div class="bg-white rounded-xl shadow overflow-hidden hover:scale-105 transition">
+      <img src="เกียรติ2.jpg" class="w-full h-64 object-cover">
+      <div class="p-4 text-center font-semibold">
+        ⭐เกียรติบัตรอบรม
+      </div>
+    </div>
+    <div class="bg-white rounded-xl shadow overflow-hidden hover:scale-105 transition">
+      <img src="บัตร3.jpg" class="w-full h-64 object-cover">
+      <div class="p-4 text-center font-semibold">
+       ⭐เกียรติบัตรผู้มีบุคลิกภาพและคุณลักษณะอันพึงประสงค์ดีเด่น
+    </div>
+  </div>
+
+</section>
+<!-- MOTTO -->
+<section id="motto" class="content-section">
+  <h2 class="text-3xl font-bold text-black mb-6">คติประจำใจ</h2>
+
+  <div class="bg-white rounded-2xl p-10 shadow text-center">
+    <p class="text-2xl md:text-3xl font-semibold text-black-800 leading-relaxed">
+      "อย่าปล่อยให้ความกลัวมาหยุดความกล้า"<br>
+    </p>
+    <div class="mt-6 text-5xl">✨</div>
+  </div>
+</section>
+
+<!-- AWARDS -->
+<section id="awards" class="content-section">
+  <h2 class="text-3xl font-bold text-black mb-6">รางวัลและผลงาน</h2>
+
+  <div class="space-y-6">
+    <div class="award-item bg-white p-6 rounded-xl shadow flex flex-col md:flex-row gap-6 items-center">
+      <img src="บัตร4.jpg" class="w-40 rounded shadow">
+      <div>
+        <h3 class="text-xl font-bold text-black-400">⭐ภาคเรียนที่ 2 ประจำปีการศึกษา 2567  </h3>
+         <p>ได้รับคักเลือก "เป็นผู้มีบุคลิกภาพและคุณลักษณะอันพึงประสงค์ดีเด่น"</p>
+      </div>
+    </div>
+
+    <div class="award-item bg-white p-6 rounded-xl shadow flex flex-col md:flex-row gap-6 items-center">
+      <img src="บัตร2.jpg" class="w-40 rounded shadow">
+      <div>
+        <h3 class="text-xl font-bold text-black-400">⭐ภาคเรียนที่ 1 ประจำปีการศึกษา 2567</h3>
+        <p>ได้รับคักเลือก "เป็นผู้มีบุคลิกภาพและคุณลักษณะอันพึงประสงค์ดีเด่น"</p>
+      </div>
+    </div>
+
+    <div class="award-item bg-white p-6 rounded-xl shadow flex flex-col md:flex-row gap-6 items-center">
+      <img src="บัตร1.jpg" class="w-40 rounded shadow">
+      <div>
+        <h3 class="text-xl font-bold text-black-400">⭐สอบไล่ได้ธรรมศึกษาชั้นตรี มัธยมศึกษา</h3>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="bg-red-900 text-white text-center p-4 mt-10">
+  จัดทำโดย นางสาวจิราภรณ์ สุวรรณ
+  <p>แผนกวิชาคอมพิวเตอร์</p>
+  <p>วิทยาลัยเทคนิคบัวใหญ่</p>
+</footer>
+
+<script>
+  document.querySelectorAll('.menu-item').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.menu-item').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.content-section').forEach(s => s.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById(btn.dataset.page).classList.add('active');
+    });
+  });
+</script>
+
+</body>
+</html>
